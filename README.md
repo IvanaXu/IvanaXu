@@ -1,4 +1,4 @@
-### བཀྲ་ཤིས་བདེ་ལེགས་ 
+### བཀྲ་ཤིས་བདེ་ལེགས་	 Hello 2027! 
 - _Practice_	[![wakatime](https://wakatime.com/badge/user/5043ee4a-e361-4607-9d47-d557f2005d05.svg)](https://wakatime.com/dashboard)	<a href="https://wakatime.com/@5043ee4a-e361-4607-9d47-d557f2005d05"><img src="https://wakatime.com/share/@IvanAXu/19fb35f7-7adc-48f4-860b-843373818e62.png" /></a> 
 - _Profile_	[![Website](https://img.shields.io/website?label=&up_color=orange&up_message=Tianchi&url=https%3A%2F%2Fshields.io)](https://tianchi.aliyun.com/home/science/scienceDetail?userId=1095279182618)	[![Website](https://img.shields.io/website?label=&up_color=violet&up_message=AIstudio&url=https%3A%2F%2Fshields.io)](https://aistudio.baidu.com/aistudio/personalcenter/thirdview/979775)	[![Website](https://img.shields.io/website?label=&up_color=blue&up_message=Kaggle&url=https%3A%2F%2Fshields.io)](https://www.kaggle.com/ivanxu/)	[![Website](https://img.shields.io/website?label=&up_color=gay&up_message=Yuque&url=https%3A%2F%2Fshields.io)](https://www.yuque.com/ivanaxu)	[![Website](https://img.shields.io/website?label=&up_color=brown&up_message=Leetcode&url=https%3A%2F%2Fshields.io)](https://leetcode.cn/u/ivanaxu)	[![Website](https://img.shields.io/website?label=&up_color=pink&up_message=Mooncakes&url=https%3A%2F%2Fshields.io)](https://mooncakes.io/user/IvanAXu)	[![Website](https://img.shields.io/website?label=&up_color=red&up_message=Gitee&url=https%3A%2F%2Fshields.io)](https://gitee.com/IvanaXu)	[![Website](https://img.shields.io/website?label=&up_color=yellow&up_message=Monkeytype&url=https%3A%2F%2Fshields.io)](https://monkeytype.com/profile/IvanaXu) 
 - _Product_	[![Website](https://img.shields.io/website?label=update&up_color=blue&up_message=BioSeqs&url=https%3A%2F%2Fshields.io)](https://github.com/paipai-Studio/BioSeqs) 
@@ -6,11 +6,14 @@
 - _Poetry Daily_ 
 
 
-> 赤壁
-> 
-> 杜牧
-> 
-> 折戟沉沙鐵未銷，自將磨洗認前朝。
-> 
-> 東風不與周郎便，銅雀春深鎖二喬。
+> 自述
 >
+> 元末明初·李延兴
+>
+> 八口凄凉生事微，中原羽骑日騑騑。
+> 
+> 天寒岁晚归难定，水远山长信转稀。
+> 
+> 青眼故人频送米，白头慈母尚缝衣。
+> 
+> 萧萧汉渚蒹葭老，好向儿时旧钓矶。
